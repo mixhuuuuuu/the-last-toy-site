@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>THE LAST TOY — A Handmade Christmas Adventure</title>
+  <meta name="description" content="THE LAST TOY is a handmade third-person Christmas adventure. Guide Oliver, a little wooden toy soldier, home for Christmas. Download for Windows PC.">
+  <meta name="author" content="Micheal Telfin">
+  <meta name="theme-color" content="#0b1526">
+  <meta name="color-scheme" content="dark">
+
+  <!-- Open Graph / social sharing. After deployment, make og:image absolute (see DEPLOY.md). -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="THE LAST TOY">
+  <meta property="og:title" content="THE LAST TOY — A Handmade Christmas Adventure">
+  <meta property="og:description" content="A little soldier. A forgotten promise. One last Christmas journey. Download the complete three-chapter adventure for Windows PC.">
+  <meta property="og:image" content="https://mixhuuuuuu.github.io/the-last-toy-site/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="THE LAST TOY title card over a screenshot of Oliver standing in the snow before a warmly lit house at Christmas.">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="THE LAST TOY — A Handmade Christmas Adventure">
+  <meta name="twitter:description" content="A little soldier. A forgotten promise. One last Christmas journey. Download for Windows PC.">
+  <meta name="twitter:image" content="https://mixhuuuuuu.github.io/the-last-toy-site/assets/og-image.jpg">
+  <meta name="twitter:image:alt" content="THE LAST TOY title card over a screenshot of Oliver standing in the snow before a warmly lit house at Christmas.">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>
+    /* Progressive enhancement flag: scroll-reveal animation only runs when main.js loads.
+       If main.js has not signalled readiness within 2.5 s, reveal everything anyway. */
+    document.documentElement.classList.replace('no-js', 'js');
+    window.setTimeout(function () {
+      if (!window.__tltReady) { document.documentElement.classList.remove('js'); }
+    }, 2500);
+  </script>
+  <script src="assets/js/release.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+  <meta property="og:url" content="https://mixhuuuuuu.github.io/the-last-toy-site/">
+  <link rel="canonical" href="https://mixhuuuuuu.github.io/the-last-toy-site/">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Inline icon sprite (no external requests). -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2.4l2.95 6.05 6.65.92-4.85 4.66 1.2 6.62L12 17.48l-5.95 3.17 1.2-6.62L2.4 9.37l6.65-.92z" fill="currentColor"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3.5v10.7m0 0l-4.2-4.2M12 14.2l4.2-4.2M4.5 17.3v1.9c0 1 .8 1.8 1.8 1.8h11.4c1 0 1.8-.8 1.8-1.8v-1.9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4.5v14.5m0 0l-5.6-5.6M12 19l5.6-5.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19.5V5m0 0l-5.6 5.6M12 5l5.6 5.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.6C10.3 5.3 8 4.7 4.5 4.9v12.9c3.5-.2 5.8.4 7.5 1.7 1.7-1.3 4-1.9 7.5-1.7V4.9c-3.5-.2-5.8.4-7.5 1.7zm0 0v12.9" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M15.8 8.2l-2.1 5.5-5.5 2.1 2.1-5.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><circle cx="12" cy="12" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2.5v19M3.8 7.2l16.4 9.6M20.2 7.2L3.8 16.8M9.6 4.1L12 6.5l2.4-2.4M9.6 19.9L12 17.5l2.4 2.4M5 10.6l3.3-.5-.5-3.3M19 13.4l-3.3.5.5 3.3M19 10.6l-3.3-.5.5-3.3M5 13.4l3.3.5-.5 3.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-brush" viewBox="0 0 24 24"><path d="M19.6 4.4c-1.6-.4-6 2.2-9.3 6.4l2.9 2.9c4.2-3.3 6.8-7.7 6.4-9.3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M10.3 10.8l2.9 2.9c-.9 2.5-2.8 4.6-5.6 5.3-1.2.3-2.5.2-3.6-.3 1.1-.6 1.5-1.4 1.7-2.6.4-2.3 2.2-4.4 4.6-5.3z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-frame" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="9" cy="10.2" r="1.7" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M4.5 17.2l4.6-4 3.4 2.9 2.6-2.2 4.4 3.7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2.4" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M10.2 9l4.8 3-4.8 3z" fill="currentColor"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.6 15.6l4.6 4.6M10.8 8.2v5.2M8.2 10.8h5.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M14.5 5.5L8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M9.5 5.5L16 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.8" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M12 11v5.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="7.9" r="1.2" fill="currentColor"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.6l4.4 4.4L19 7.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <!-- ============================== HEADER ============================== -->
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="THE LAST TOY — back to top">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="40" height="40"><use href="#i-star" x="8" y="8" width="32" height="32"></use></svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">The Last Toy</span>
+          <span class="brand__sub">A Christmas story by Micheal Telfin</span>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#story">Story</a>
+        <a href="#chapters">Chapters</a>
+        <a href="#inside">Inside</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+      <a class="btn btn--primary btn--small site-header__cta" href="downloads/THE_LAST_TOY_Windows.zip" data-release-link download>
+        <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>
+        <span>Download</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__sky" aria-hidden="true">
+        <span class="hero__glow hero__glow--warm"></span>
+        <span class="hero__glow hero__glow--cool"></span>
+        <span class="hero__stars"></span>
+        <span class="hero__snow" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </span>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow">
+            <svg class="icon icon--star" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+            A handmade Christmas adventure
+          </p>
+          <h1 class="hero__title" id="hero-title">The Last <span class="hero__title-accent">Toy</span></h1>
+          <p class="hero__tagline">A little soldier. A forgotten promise. One last Christmas journey.</p>
+          <p class="hero__lead">Guide Oliver, a handmade wooden toy soldier, from a dust-warm attic workbench, out through an open window and across a moonlit winter garden to a house that is waiting for Christmas.</p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--large" href="downloads/THE_LAST_TOY_Windows.zip" data-release-link download>
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>
+              <span class="btn__stack">
+                <span class="btn__label">Download for Windows</span>
+                <span class="btn__meta">v<span data-release="version">1.0.0</span> &middot; <span data-release="package_size_human">294.3 MB</span> &middot; ZIP</span>
+              </span>
+            </a>
+            <a class="btn btn--ghost btn--large" href="#story">
+              <span>Explore the game</span>
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-down"></use></svg>
+            </a>
+          </div>
+
+          <ul class="hero__facts" aria-label="Release facts">
+            <li><strong>Windows PC</strong> &middot; 10/11 &middot; x86_64</li>
+            <li>Three chapters</li>
+            <li>No installer needed</li>
+          </ul>
+        </div>
+
+        <figure class="hero__art" data-reveal>
+          <span class="hero__art-glow" aria-hidden="true"></span>
+          <svg class="hero__spark hero__spark--one" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+          <svg class="hero__spark hero__spark--two" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+          <div class="hero__frame">
+            <img
+              src="assets/screenshots/hero-house.jpg"
+              srcset="assets/screenshots/hero-house-800.jpg 800w, assets/screenshots/hero-house.jpg 1600w"
+              sizes="(max-width: 960px) 92vw, 560px"
+              width="1600" height="900"
+              alt="Oliver, the wooden toy soldier, stands in fresh snow before a warmly lit clapboard house with a wreath on its porch door, snow-covered pines and a nutcracker on guard."
+              fetchpriority="high" decoding="async">
+          </div>
+          <figcaption class="hero__frame-caption">
+            <span class="hero__frame-dot" aria-hidden="true"></span>
+            In-game capture &middot; The old house beyond the winter garden
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============================== CHAPTER INDEX STRIP ============================== -->
+    <nav class="chapter-strip" aria-label="Chapters at a glance">
+      <div class="container chapter-strip__inner">
+        <p class="chapter-strip__label">Three chapters &middot; one complete story</p>
+        <ol class="chapter-strip__list">
+          <li><a href="#chapter-1"><span class="chapter-strip__num" aria-hidden="true">I</span> The Forgotten Workshop</a></li>
+          <li><a href="#chapter-2"><span class="chapter-strip__num" aria-hidden="true">II</span> The World Outside</a></li>
+          <li><a href="#chapter-3"><span class="chapter-strip__num" aria-hidden="true">III</span> Home for Christmas</a></li>
+        </ol>
+      </div>
+    </nav>
+
+    <!-- ============================== STORY ============================== -->
+    <section class="section story" id="story" aria-labelledby="story-title">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="eyebrow">
+            <svg class="icon icon--star" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+            The story
+          </p>
+          <h2 class="section__title" id="story-title">He was made for someone.</h2>
+        </div>
+
+        <div class="story__grid">
+          <div class="story__text" data-reveal>
+            <p class="story__lead">On a cold December night, a small wooden toy soldier wakes on a workbench in a forgotten attic workshop. His name is Oliver. Beside him lies an old delivery tag, and on its back a hand-drawn map pointing beyond the winter garden. Half of the star on his chest is still raw, unpainted wood.</p>
+            <p>Follow him out through the open window, across a midnight garden of snow-laden pines, lanterns and frozen streams, and into a house where a family&rsquo;s memories are waiting. Somewhere between the workbench and the Christmas tree, a promise made long ago is waiting to be kept.</p>
+            <blockquote class="pull-quote">
+              <p>&ldquo;For June, when the star is finally finished.&rdquo;</p>
+              <footer>&mdash; Elias, on the old delivery tag</footer>
+            </blockquote>
+          </div>
+
+          <div class="story__clues">
+            <p class="story__clues-label"><span>The clue</span> &mdash; the tag and the map, exactly as they appear in the game</p>
+            <div class="clue-grid">
+              <figure class="clue">
+                <a class="clue__link" href="assets/screenshots/clue-order-tag.jpg" data-lightbox data-caption="The old delivery tag: &ldquo;For June &mdash; a Christmas gift from Elias. Deliver to her home beyond the winter garden.&rdquo;">
+                  <img src="assets/screenshots/clue-order-tag-800.jpg" srcset="assets/screenshots/clue-order-tag-800.jpg 800w, assets/screenshots/clue-order-tag.jpg 1600w" sizes="(max-width: 700px) 92vw, 300px" width="800" height="450" loading="lazy" decoding="async" alt="In-game view of Oliver's old delivery tag: “For June — a Christmas gift from Elias — deliver to her home beyond the winter garden. For June, when the star is finally finished. — Elias.”">
+                  <span class="clue__zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-zoom"></use></svg></span>
+                </a>
+                <figcaption><strong>The old delivery tag.</strong> A girl&rsquo;s name, a sender&rsquo;s promise, and one condition: <em>when the star is finally finished</em>.</figcaption>
+              </figure>
+              <figure class="clue">
+                <a class="clue__link" href="assets/screenshots/clue-delivery-map.jpg" data-lightbox data-caption="Elias&rsquo;s Delivery Map, drawn on the back of the tag: the winter-garden route from Workshop 37 to the house beyond the final gate.">
+                  <img src="assets/screenshots/clue-delivery-map-800.jpg" srcset="assets/screenshots/clue-delivery-map-800.jpg 800w, assets/screenshots/clue-delivery-map.jpg 1600w" sizes="(max-width: 700px) 92vw, 300px" width="800" height="450" loading="lazy" decoding="async" alt="In-game view of Elias's hand-drawn delivery map showing a dashed route from Workshop 37 past a snowy garden path, broken fence, garden shed, frozen crossing, hedge maze and final gate to June's home.">
+                  <span class="clue__zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-zoom"></use></svg></span>
+                </a>
+                <figcaption><strong>Elias&rsquo;s Delivery Map.</strong> The route on the back of the tag: snowy garden path, broken fence, garden shed, frozen crossing, hedge maze, final gate.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CHAPTERS ============================== -->
+    <section class="section chapters" id="chapters" aria-labelledby="chapters-title">
+      <div class="container">
+        <div class="section__head section__head--center" data-reveal>
+          <p class="eyebrow">
+            <svg class="icon icon--star" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+            The chapters
+          </p>
+          <h2 class="section__title" id="chapters-title">One journey, told in three chapters.</h2>
+          <p class="section__lead">A complete story with a beginning, a middle and a homecoming &mdash; played as one continuous adventure, from the workshop bench to the Christmas tree.</p>
+        </div>
+
+        <div class="chapter-grid">
+          <article class="chapter-card" id="chapter-1" data-reveal>
+            <div class="chapter-card__media">
+              <img src="assets/screenshots/01-workshop-workbench-800.jpg" srcset="assets/screenshots/01-workshop-workbench-800.jpg 800w, assets/screenshots/01-workshop-workbench.jpg 1600w" sizes="(max-width: 760px) 92vw, (max-width: 1040px) 46vw, 360px" width="800" height="450" loading="lazy" decoding="async" alt="Oliver the toy soldier stands on a wooden workbench beside the old delivery tag, with a nutcracker, paint pots and brushes under warm workshop lights.">
+              <span class="chapter-card__badge">Chapter I</span>
+            </div>
+            <div class="chapter-card__body">
+              <p class="chapter-card__kicker">Workshop 37 &middot; lamplight and sawdust</p>
+              <h3 class="chapter-card__title">The Forgotten Workshop</h3>
+              <p>Oliver wakes among half-finished toys in a lamplit attic workshop. An old delivery tag bears a girl&rsquo;s name, and a hand-drawn map on its back shows the way. First, he has to find a way out.</p>
+            </div>
+          </article>
+
+          <article class="chapter-card" id="chapter-2" data-reveal>
+            <div class="chapter-card__media">
+              <img src="assets/screenshots/02-winter-garden-800.jpg" srcset="assets/screenshots/02-winter-garden-800.jpg 800w, assets/screenshots/02-winter-garden.jpg 1600w" sizes="(max-width: 760px) 92vw, (max-width: 1040px) 46vw, 360px" width="800" height="450" loading="lazy" decoding="async" alt="Oliver stands on a stepping stone along a snowy garden path lined with glowing lanterns and snow-covered pines, with a golden star shining on a hedge in the distance.">
+              <span class="chapter-card__badge">Chapter II</span>
+            </div>
+            <div class="chapter-card__body">
+              <p class="chapter-card__kicker">The winter garden &middot; snow and lanterns</p>
+              <h3 class="chapter-card__title">The World Outside</h3>
+              <p>Beyond the open window lies a walled winter garden under a winter moon: snowy pines, a broken fence, a frozen stream and a hedge maze. Hop, balance and climb across it to reach the old house beyond the gate.</p>
+            </div>
+          </article>
+
+          <article class="chapter-card" id="chapter-3" data-reveal>
+            <div class="chapter-card__media">
+              <img src="assets/screenshots/08-living-room-800.jpg" srcset="assets/screenshots/08-living-room-800.jpg 800w, assets/screenshots/08-living-room.jpg 1600w" sizes="(max-width: 760px) 92vw, (max-width: 1040px) 46vw, 360px" width="800" height="450" loading="lazy" decoding="async" alt="The warmly lit living room of the old house, with a tall decorated Christmas tree, a green sofa, bookshelves and a framed family photograph on a table.">
+              <span class="chapter-card__badge">Chapter III</span>
+            </div>
+            <div class="chapter-card__body">
+              <p class="chapter-card__kicker">The old house &middot; lamplight and pine</p>
+              <h3 class="chapter-card__title">Home for Christmas</h3>
+              <p>Inside, warm lamplight, a tall Christmas tree and an attic workbench hold the pieces of a family&rsquo;s story. A half-finished star, a hallway music box and one small act of courage bring the journey to its close.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== INSIDE / FEATURES ============================== -->
+    <section class="section inside" id="inside" aria-labelledby="inside-title">
+      <div class="container">
+        <div class="inside__layout">
+          <div class="inside__intro" data-reveal>
+            <p class="eyebrow">
+              <svg class="icon icon--star" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+              Inside the game
+            </p>
+            <h2 class="section__title" id="inside-title">Small in scale. Made by hand.</h2>
+            <p class="section__lead">A compact, complete adventure built in Godot 4.8 &mdash; no filler and no live-service trimmings, just a story to play from the title screen to the credits.</p>
+            <a class="btn btn--ghost" href="#gallery">
+              <span>See the gallery</span>
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-down"></use></svg>
+            </a>
+          </div>
+
+          <ul class="feature-grid" role="list">
+            <li class="feature" data-reveal>
+              <span class="feature__icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-book"></use></svg></span>
+              <h3 class="feature__title">A complete three-chapter story</h3>
+              <p>From a forgotten attic workshop to a snowbound garden and a warm house at Christmas &mdash; a beginning, a middle and an ending, all in one release.</p>
+            </li>
+            <li class="feature" data-reveal>
+              <span class="feature__icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-compass"></use></svg></span>
+              <h3 class="feature__title">Third-person exploration at toy scale</h3>
+              <p>Play as Oliver, an 18&nbsp;cm wooden soldier, in a world built at human scale &mdash; where workbenches are cliffs and one determined step can carry you across a stream.</p>
+            </li>
+            <li class="feature" data-reveal>
+              <span class="feature__icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-snow"></use></svg></span>
+              <h3 class="feature__title">Winter-garden traversal</h3>
+              <p>Hop crates, cross planks, climb a shed roof, step stone to stone over a frozen stream and find your way through a hedge maze to the final gate.</p>
+            </li>
+            <li class="feature" data-reveal>
+              <span class="feature__icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-brush"></use></svg></span>
+              <h3 class="feature__title">Hand-crafted story interactions</h3>
+              <p>Read the old delivery tag, paint the star on your own chest, wind the hallway music box and listen as the house wakes up around you.</p>
+            </li>
+            <li class="feature" data-reveal>
+              <span class="feature__icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-frame"></use></svg></span>
+              <h3 class="feature__title">Environmental storytelling</h3>
+              <p>Half-finished toys, hand-drawn maps, family photographs and keepsakes reward a second look in every room and every corner of the garden.</p>
+            </li>
+            <li class="feature" data-reveal>
+              <span class="feature__icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-film"></use></svg></span>
+              <h3 class="feature__title">Cinematic narrative moments</h3>
+              <p>In-engine cutscenes, warm lamplight and a Christmas score carry the story from the first clock tick in the dark workshop to the final credits.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== GALLERY ============================== -->
+    <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section__head section__head--center" data-reveal>
+          <p class="eyebrow">
+            <svg class="icon icon--star" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+            Gallery
+          </p>
+          <h2 class="section__title" id="gallery-title">Scenes from the journey.</h2>
+          <p class="section__lead">Every frame below is an in-engine capture from the game. Select any image to view it larger &mdash; use the arrow keys to move between scenes and <kbd>Esc</kbd> to close.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="shot" data-reveal>
+            <a class="shot__link" href="assets/screenshots/01-workshop-workbench.jpg" data-lightbox data-caption="Chapter 1 &mdash; Oliver on the starting workbench beside the old delivery tag." aria-label="View larger: Oliver on the starting workbench beside the old delivery tag">
+              <img src="assets/screenshots/01-workshop-workbench-800.jpg" srcset="assets/screenshots/01-workshop-workbench-800.jpg 800w, assets/screenshots/01-workshop-workbench.jpg 1600w" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 46vw, 30vw" width="800" height="450" loading="lazy" decoding="async" alt="Oliver the toy soldier on a wooden workbench beside the old delivery tag, with a nutcracker, brushes and paint pots in warm workshop light.">
+              <span class="shot__zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-zoom"></use></svg></span>
+            </a>
+            <figcaption><span class="shot__num" aria-hidden="true">01</span><span>Chapter 1 &middot; The workbench where Oliver wakes, beside the old delivery tag.</span></figcaption>
+          </figure>
+
+          <figure class="shot" data-reveal>
+            <a class="shot__link" href="assets/screenshots/02-winter-garden.jpg" data-lightbox data-caption="Chapter 2 &mdash; stepping stones into the walled winter garden." aria-label="View larger: stepping stones into the walled winter garden">
+              <img src="assets/screenshots/02-winter-garden-800.jpg" srcset="assets/screenshots/02-winter-garden-800.jpg 800w, assets/screenshots/02-winter-garden.jpg 1600w" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 46vw, 30vw" width="800" height="450" loading="lazy" decoding="async" alt="Oliver on a path of stepping stones in a snow-covered walled garden, with glowing lanterns, snow-laden pines and a golden star ornament on a distant hedge.">
+              <span class="shot__zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-zoom"></use></svg></span>
+            </a>
+            <figcaption><span class="shot__num" aria-hidden="true">02</span><span>Chapter 2 &middot; Stepping stones into the walled winter garden.</span></figcaption>
+          </figure>
+
+          <figure class="shot" data-reveal>
+            <a class="shot__link" href="assets/screenshots/03-crates-and-fence.jpg" data-lightbox data-caption="Chapter 2 &mdash; crates, a broken fence and a fallen plank block the old garden path." aria-label="View larger: crates, a broken fence and a fallen plank on the old garden path">
+              <img src="assets/screenshots/03-crates-and-fence-800.jpg" srcset="assets/screenshots/03-crates-and-fence-800.jpg 800w, assets/screenshots/03-crates-and-fence.jpg 1600w" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 46vw, 30vw" width="800" height="450" loading="lazy" decoding="async" alt="Oliver faces a stack of snow-topped crates and fallen planks in front of a wooden fence with a broken section and a red ring handle.">
+              <span class="shot__zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-zoom"></use></svg></span>
+            </a>
+            <figcaption><span class="shot__num" aria-hidden="true">03</span><span>Chapter 2 &middot; Crates, a broken fence and a fallen plank on the old garden path.</span></figcaption>
+          </figure>
+
+          <figure class="shot" data-reveal>
+            <a class="shot__link" href="assets/screenshots/04-frozen-crossing.jpg" data-lightbox data-caption="Chapter 2 &mdash; the frozen crossing under a full moon." aria-label="View larger: the frozen crossing under a full moon">
+              <img src="assets/screenshots/04-frozen-crossing-800.jpg" srcset="assets/screenshots/04-frozen-crossing-800.jpg 800w, assets/screenshots/04-frozen-crossing.jpg 1600w" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 46vw, 30vw" width="800" height="450" loading="lazy" decoding="async" alt="Oliver, seen in silhouette, stands on a snow-capped stepping stone in a frozen stream beneath tall pines and a bright full moon.">
+              <span class="shot__zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-zoom"></use></svg></span>
+            </a>
+            <figcaption><span class="shot__num" aria-hidden="true">04</span><span>Chapter 2 &middot; The frozen crossing under a full moon.</span></figcaption>
+          </figure>
+
+          <figure class="shot" data-reveal>
+            <a class="shot__link" href="assets/screenshots/05-gate-steps.jpg" data-lightbox data-caption="Chapter 2 &mdash; lantern-lit steps up to the garden gate." aria-label="View larger: lantern-lit steps up to the garden gate">
+              <img src="assets/screenshots/05-gate-steps-800.jpg" srcset="assets/screenshots/05-gate-steps-800.jpg 800w, assets/screenshots/05-gate-steps.jpg 1600w" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 46vw, 30vw" width="800" height="450" loading="lazy" decoding="async" alt="Oliver climbs broad snow-covered stone steps between a stone wall and a tall green hedge, with warm lanterns glowing at the top.">
+              <span class="shot__zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-zoom"></use></svg></span>
+            </a>
+            <figcaption><span class="shot__num" aria-hidden="true">05</span><span>Chapter 2 &middot; Lantern-lit steps up to the garden gate.</span></figcaption>
+          </figure>
+
+          <figure class="shot" data-reveal>
+            <a class="shot__link" href="assets/screenshots/06-house-reveal.jpg" data-lightbox data-caption="Chapter 2 &mdash; the garden gate opens on the old house and its snow-covered pines." aria-label="View larger: the garden gate opens on the old house and snow-covered pines">
+              <img src="assets/screenshots/06-house-reveal-800.jpg" srcset="assets/screenshots/06-house-reveal-800.jpg 800w, assets/screenshots/06-house-reveal.jpg 1600w" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 46vw, 30vw" width="800" height="450" loading="lazy" decoding="async" alt="Through the opening of a stone garden gate, the old house with lit windows appears across a snowy garden full of decorated pines, lanterns and topiaries under a starry sky.">
+              <span class="shot__zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-zoom"></use></svg></span>
+            </a>
+            <figcaption><span class="shot__num" aria-hidden="true">06</span><span>Chapter 2 &middot; The garden gate opens on the old house and its snow-covered pines.</span></figcaption>
+          </figure>
+
+          <figure class="shot" data-reveal>
+            <a class="shot__link" href="assets/screenshots/07-porch-light.jpg" data-lightbox data-caption="Chapter 2 &mdash; porch light on at the old house, with its wreath, topiaries and frozen fountain." aria-label="View larger: porch light on at the old house">
+              <img src="assets/screenshots/07-porch-light-800.jpg" srcset="assets/screenshots/07-porch-light-800.jpg 800w, assets/screenshots/07-porch-light.jpg 1600w" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 46vw, 30vw" width="800" height="450" loading="lazy" decoding="async" alt="Oliver stands in the snowy front garden looking toward the old house, its porch glowing warmly with a wreath on the door, snow-topped topiaries and a street lantern.">
+              <span class="shot__zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-zoom"></use></svg></span>
+            </a>
+            <figcaption><span class="shot__num" aria-hidden="true">07</span><span>Chapter 2 &middot; Porch light on at the old house, with its wreath, topiaries and frozen fountain.</span></figcaption>
+          </figure>
+
+          <figure class="shot" data-reveal>
+            <a class="shot__link" href="assets/screenshots/08-living-room.jpg" data-lightbox data-caption="Chapter 3 &mdash; the living room of the old house: tree, garlands and bookshelves." aria-label="View larger: the living room of the old house">
+              <img src="assets/screenshots/08-living-room-800.jpg" srcset="assets/screenshots/08-living-room-800.jpg 800w, assets/screenshots/08-living-room.jpg 1600w" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 46vw, 30vw" width="800" height="450" loading="lazy" decoding="async" alt="A warm living room with a tall Christmas tree covered in golden stars and ornaments, a green sofa, garlands along the balcony rail, bookshelves and a framed family photograph.">
+              <span class="shot__zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-zoom"></use></svg></span>
+            </a>
+            <figcaption><span class="shot__num" aria-hidden="true">08</span><span>Chapter 3 &middot; The living room of the old house: tree, garlands and bookshelves.</span></figcaption>
+          </figure>
+
+          <figure class="shot" data-reveal>
+            <a class="shot__link" href="assets/screenshots/09-attic-workbench.jpg" data-lightbox data-caption="Chapter 3 &mdash; the attic workbench beneath the rafters." aria-label="View larger: the attic workbench beneath the rafters">
+              <img src="assets/screenshots/09-attic-workbench-800.jpg" srcset="assets/screenshots/09-attic-workbench-800.jpg 800w, assets/screenshots/09-attic-workbench.jpg 1600w" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 46vw, 30vw" width="800" height="450" loading="lazy" decoding="async" alt="The attic of the old house with exposed timber rafters, green patterned wallpaper, a rocking horse, stacked trunks and a lamp-lit workbench covered with paper, books and paint.">
+              <span class="shot__zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-zoom"></use></svg></span>
+            </a>
+            <figcaption><span class="shot__num" aria-hidden="true">09</span><span>Chapter 3 &middot; The attic workbench beneath the rafters.</span></figcaption>
+          </figure>
+
+          <figure class="shot" data-reveal>
+            <a class="shot__link" href="assets/screenshots/10-attic-photo.jpg" data-lightbox data-caption="Chapter 3 &mdash; a family photograph, a letter and a tin of gilding paint on the attic workbench." aria-label="View larger: a family photograph, a letter and a tin of gilding paint on the attic workbench">
+              <img src="assets/screenshots/10-attic-photo-800.jpg" srcset="assets/screenshots/10-attic-photo-800.jpg 800w, assets/screenshots/10-attic-photo.jpg 1600w" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 46vw, 30vw" width="800" height="450" loading="lazy" decoding="async" alt="Close view of the attic workbench: a framed photograph of a girl holding a toy soldier and an older craftsman, a handwritten letter, a paintbrush and a tin of gilding paint under a warm desk lamp.">
+              <span class="shot__zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-zoom"></use></svg></span>
+            </a>
+            <figcaption><span class="shot__num" aria-hidden="true">10</span><span>Chapter 3 &middot; A family photograph, a letter and a tin of gilding paint on the attic workbench.</span></figcaption>
+          </figure>
+
+          <figure class="shot" data-reveal>
+            <a class="shot__link" href="assets/screenshots/11-painted-star.jpg" data-lightbox data-caption="Chapter 3 &mdash; Oliver finishes the last strokes on the star on his own chest." aria-label="View larger: Oliver finishes the last strokes on the star on his own chest">
+              <img src="assets/screenshots/11-painted-star-800.jpg" srcset="assets/screenshots/11-painted-star-800.jpg 800w, assets/screenshots/11-painted-star.jpg 1600w" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 46vw, 30vw" width="800" height="450" loading="lazy" decoding="async" alt="Close-up of Oliver in his red coat and shako holding a paintbrush up, with the star on his chest freshly painted, beside the letter, paint pot and a framed sketch of a toy soldier.">
+              <span class="shot__zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-zoom"></use></svg></span>
+            </a>
+            <figcaption><span class="shot__num" aria-hidden="true">11</span><span>Chapter 3 &middot; Oliver finishes the last strokes on the star on his own chest.</span></figcaption>
+          </figure>
+
+          <figure class="shot" data-reveal>
+            <a class="shot__link" href="assets/screenshots/12-music-box.jpg" data-lightbox data-caption="Chapter 3 &mdash; the hallway music box, waiting to be wound." aria-label="View larger: the hallway music box, waiting to be wound">
+              <img src="assets/screenshots/12-music-box-800.jpg" srcset="assets/screenshots/12-music-box-800.jpg 800w, assets/screenshots/12-music-box.jpg 1600w" sizes="(max-width: 640px) 92vw, (max-width: 1000px) 46vw, 30vw" width="800" height="450" loading="lazy" decoding="async" alt="Oliver stands on the wooden hallway floor in front of a small ornate wooden music box with a brass crank, resting on a low chest by a red curtain.">
+              <span class="shot__zoom" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-zoom"></use></svg></span>
+            </a>
+            <figcaption><span class="shot__num" aria-hidden="true">12</span><span>Chapter 3 &middot; The hallway music box, waiting to be wound.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== DOWNLOAD ============================== -->
+    <section class="section download" id="download" aria-labelledby="download-title">
+      <div class="container">
+        <div class="download__panel" data-reveal>
+          <span class="download__glow" aria-hidden="true"></span>
+          <svg class="download__star download__star--one" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+          <svg class="download__star download__star--two" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+
+          <div class="download__grid">
+            <div class="download__pitch">
+              <p class="eyebrow">
+                <svg class="icon icon--star" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+                Download
+              </p>
+              <h2 class="section__title" id="download-title">Take Oliver home for Christmas.</h2>
+              <p class="section__lead">THE LAST TOY is ready to play on Windows PC. Download the ZIP, unzip it to any folder and double-click the game &mdash; there is no installer and no account to create.</p>
+
+              <a class="btn btn--primary btn--xlarge" href="downloads/THE_LAST_TOY_Windows.zip" data-release-link download>
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-download"></use></svg>
+                <span class="btn__stack">
+                  <span class="btn__label">Download for Windows</span>
+                  <span class="btn__meta"><span data-release="package_file">THE_LAST_TOY_Windows.zip</span> &middot; <span data-release="package_size_human">294.3 MB</span> &middot; v<span data-release="version">1.0.0</span></span>
+                </span>
+              </a>
+              <p class="download__platform">
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+                <span>Windows PC &middot; <span data-release="platform_os_arch">Windows 10 / 11 · x86_64</span> &middot; Single-player &middot; Keyboard &amp; mouse</span>
+              </p>
+            </div>
+
+            <div class="release-card">
+              <h3 class="release-card__title">Release details</h3>
+              <dl class="release-card__list">
+                <div>
+                  <dt>Version</dt>
+                  <dd><span data-release="version">1.0.0</span></dd>
+                </div>
+                <div>
+                  <dt>Build date</dt>
+                  <dd><time data-release="build_date" datetime="2026-12-27">2026-12-27</time></dd>
+                </div>
+                <div>
+                  <dt>Platform</dt>
+                  <dd>Windows PC &middot; <span data-release="platform_os_arch">Windows 10 / 11 · x86_64</span></dd>
+                </div>
+                <div>
+                  <dt>Package</dt>
+                  <dd><code data-release="package_file">THE_LAST_TOY_Windows.zip</code></dd>
+                </div>
+                <div>
+                  <dt>ZIP size</dt>
+                  <dd><span data-release="package_size_human">294.3 MB</span></dd>
+                </div>
+                <div>
+                  <dt>EXE size</dt>
+                  <dd><span data-release="exe_size_human">381.9 MB</span></dd>
+                </div>
+                <div>
+                  <dt>Engine</dt>
+                  <dd><span data-release="engine">Godot 4.8</span></dd>
+                </div>
+                <div class="release-card__hash">
+                  <dt>ZIP SHA-256</dt>
+                  <dd><code class="hash" data-release="package_sha256">0aa8896f905d628a7ee86c57adfdaf50a2b52ce783403bedc03bfebb837f91c0</code></dd>
+                </div>
+                <div class="release-card__hash">
+                  <dt>EXE SHA-256</dt>
+                  <dd><code class="hash" data-release="exe_sha256">a6300496c18d77dd1aed3637baf2e62f1a65db2d3b42b859bf2737224d082370</code></dd>
+                </div>
+              </dl>
+              <p class="release-card__note">Compare the SHA-256 checksum of your downloaded ZIP with the value above to confirm the file arrived intact.</p>
+            </div>
+          </div>
+
+          <div class="download__howto">
+            <h3 class="download__howto-title">How to play</h3>
+            <ol class="steps" role="list">
+              <li class="step">
+                <span class="step__num" aria-hidden="true">1</span>
+                <div>
+                  <h4 class="step__title">Unzip the download</h4>
+                  <p>Save <code>THE_LAST_TOY_Windows.zip</code> and extract it to any folder you like.</p>
+                </div>
+              </li>
+              <li class="step">
+                <span class="step__num" aria-hidden="true">2</span>
+                <div>
+                  <h4 class="step__title">Run THE_LAST_TOY.exe</h4>
+                  <p>Open the extracted folder and double-click the game. Nothing else needs installing.</p>
+                </div>
+              </li>
+              <li class="step">
+                <span class="step__num" aria-hidden="true">3</span>
+                <div>
+                  <h4 class="step__title">Play the story</h4>
+                  <p>Start from the title screen and follow Oliver through all three chapters.</p>
+                </div>
+              </li>
+            </ol>
+
+            <aside class="callout" aria-label="Windows SmartScreen note">
+              <span class="callout__icon" aria-hidden="true"><svg class="icon" focusable="false"><use href="#i-info"></use></svg></span>
+              <div>
+                <h4 class="callout__title">First launch: a note about Windows SmartScreen</h4>
+                <p>THE LAST TOY is an independent release and <code>THE_LAST_TOY.exe</code> is not code-signed, so Windows may show a blue <em>&ldquo;Windows protected your PC&rdquo;</em> box the first time you run it. Select <strong>More info</strong>, then <strong>Run anyway</strong> to launch the game.</p>
+                <p>The ZIP contains <code>THE_LAST_TOY.exe</code> and <code>README.txt</code>. The game is played with keyboard and mouse.</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== ABOUT / CREDITS ============================== -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about__grid">
+          <div class="about__text" data-reveal>
+            <p class="eyebrow">
+              <svg class="icon icon--star" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+              About
+            </p>
+            <h2 class="section__title" id="about-title">Made by Micheal Telfin.</h2>
+            <p class="section__lead">THE LAST TOY is an independently made Christmas adventure, built in Godot 4.8 and released in 2026. It is a complete, self-contained story told across three chapters &mdash; from a forgotten workshop to a home for Christmas.</p>
+            <p>Everything on this page comes from the game itself: each screenshot is an in-engine capture, and the delivery tag and hand-drawn map are the real in-game prop and interface.</p>
+            <p class="about__signoff">
+              <svg class="icon icon--star" aria-hidden="true" focusable="false"><use href="#i-star"></use></svg>
+              <span>Thank you for playing &mdash; and Merry Christmas.</span>
+            </p>
+          </div>
+
+          <div class="credits" data-reveal>
+            <h3 class="credits__title">Credits &amp; thanks</h3>
+            <dl class="credits__list">
+              <div>
+                <dt>Game</dt>
+                <dd><strong>Made by Micheal Telfin</strong></dd>
+              </div>
+              <div>
+                <dt>Engine</dt>
+                <dd>Godot 4.8 (MIT licence)</dd>
+              </div>
+              <div>
+                <dt>Sound</dt>
+                <dd>Includes CC0 1.0 sound effects from Kenney&rsquo;s <em>RPG Audio</em> pack (kenney.nl), original synthesized effects and ambience, and music supplied for the project.</dd>
+              </div>
+              <div>
+                <dt>Typefaces</dt>
+                <dd>Fraunces and Nunito on this website; Fredoka and Nunito in the game &mdash; all under the SIL Open Font License 1.1.</dd>
+              </div>
+              <div>
+                <dt>Images</dt>
+                <dd>In-engine captures from THE LAST TOY. The sharing card is composed from the hero capture.</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================== FOOTER ============================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <a class="brand brand--footer" href="#top" aria-label="THE LAST TOY — back to top">
+            <span class="brand__mark" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="40" height="40"><use href="#i-star" x="8" y="8" width="32" height="32"></use></svg>
+            </span>
+            <span class="brand__text">
+              <span class="brand__name">The Last Toy</span>
+              <span class="brand__sub">Made by Micheal Telfin</span>
+            </span>
+          </a>
+          <p>A little soldier. A forgotten promise. One last Christmas journey.</p>
+        </div>
+
+        <nav class="site-footer__col" aria-label="Footer">
+          <p class="site-footer__heading">Explore</p>
+          <ul role="list">
+            <li><a href="#story">Story</a></li>
+            <li><a href="#chapters">Chapters</a></li>
+            <li><a href="#inside">Inside the game</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#about">About &amp; credits</a></li>
+          </ul>
+        </nav>
+
+        <div class="site-footer__col">
+          <p class="site-footer__heading">Download</p>
+          <ul role="list">
+            <li><a href="downloads/THE_LAST_TOY_Windows.zip" data-release-link download>THE_LAST_TOY_Windows.zip</a></li>
+            <li><a href="#download">How to play</a></li>
+            <li><a href="release_manifest.json">Release manifest (JSON)</a></li>
+          </ul>
+          <p class="site-footer__small">Version <span data-release="version">1.0.0</span> &middot; Windows PC &middot; x86_64</p>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>&copy; 2026 Micheal Telfin. THE LAST TOY was made by Micheal Telfin.</p>
+        <p class="site-footer__bottom-right">
+          <span>Built with Godot 4.8</span>
+          <a class="site-footer__top" href="#top">
+            Back to top
+            <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-arrow-up"></use></svg>
+          </a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================== LIGHTBOX ============================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden>
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+    <button class="lightbox__btn lightbox__close" type="button" data-lightbox-close aria-label="Close image viewer">
+      <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-close"></use></svg>
+    </button>
+    <figure class="lightbox__frame">
+      <div class="lightbox__stage">
+        <button class="lightbox__btn lightbox__nav lightbox__prev" type="button" data-lightbox-prev aria-label="Previous image">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-prev"></use></svg>
+        </button>
+        <img class="lightbox__img" id="lightbox-img" src="assets/screenshots/hero-house.jpg" alt="Enlarged screenshot from THE LAST TOY" width="1600" height="900">
+        <button class="lightbox__btn lightbox__nav lightbox__next" type="button" data-lightbox-next aria-label="Next image">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#i-next"></use></svg>
+        </button>
+      </div>
+      <figcaption class="lightbox__caption">
+        <span class="lightbox__text" id="lightbox-caption"></span>
+        <span class="lightbox__count" id="lightbox-count" aria-live="polite"></span>
+      </figcaption>
+    </figure>
+  </div>
+</body>
+</html>
