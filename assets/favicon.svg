@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="THE LAST TOY">
+  <defs>
+    <linearGradient id="starGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f9dd9a"/>
+      <stop offset="0.55" stop-color="#ecbe6a"/>
+      <stop offset="1" stop-color="#d59a41"/>
+    </linearGradient>
+    <radialGradient id="night" cx="50%" cy="34%" r="80%">
+      <stop offset="0" stop-color="#172a49"/>
+      <stop offset="1" stop-color="#0a1322"/>
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="32" r="31" fill="url(#night)"/>
+  <circle cx="32" cy="32" r="28.4" fill="none" stroke="#e9b85c" stroke-opacity="0.55" stroke-width="1.5"/>
+  <path d="M32 10.6l6.05 12.9 14.15 1.85-10.35 9.85 2.55 14.05L32 42.85 19.6 49.25l2.55-14.05L11.8 25.35l14.15-1.85z" fill="url(#starGold)"/>
+  <path d="M32 10.6l2.7 5.76-2.7 6.54-2.7-6.54z" fill="#fdecc4" opacity="0.9"/>
+  <circle cx="32" cy="31.4" r="2.5" fill="#fff7e2"/>
+</svg>
